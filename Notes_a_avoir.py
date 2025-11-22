@@ -1,6 +1,6 @@
 total = 0
 
-pond_restante = float(input('Pondération restante (%): '))
+pond_restante = float(input('Pondération restante au final (%): '))
 total_pond = pond_restante
 while True:
     pond = input('Pondération de l\'évaluation effectuée (%) : ')
