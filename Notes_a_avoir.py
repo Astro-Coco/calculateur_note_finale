@@ -16,6 +16,14 @@ while True:
 
     if total_pond >= 100:
         break
-
+rip = False
 for i in [50 + 5*k for k in range(0,11)]:
-    print(f'Note à avoir pour {i} : {((i*total_pond-total)/pond_restante):.3f}')
+    val = (i*total_pond-total)/pond_restante
+    if val > 100:
+        rip= True
+        break
+        
+    print(f'Note à avoir pour {i} : {val:.3f}')
+    
+if rip:
+    print("Après calcul, t'es cooked anyway, va work sur Zenith c'est plus worth it")
